@@ -10,14 +10,25 @@ Much of nixlab is written with AI assistance ([its disclosure](https://github.co
 
 ## Call for examiners
 
-We're looking for **one or two independent examiners**, ideally people known in the NixOS, Nix or Kubernetes (CNCF) communities, whose names others trust.
+We're looking for **one or two independent examiners**, people whose names others in the community trust.
 
-- **The work:** write or review a sealed set of questions (about 100) and a few broken-lab tasks, examine live for about three hours with follow-up questions, grade against a published rubric, and sign a public report. About 20–30 hours in total.
-- **Paid**, with a fixed fee agreed in advance, paid regardless of the result and published with the rules. A fail is published like a pass.
-- **Independent:** you keep the sealed material from the candidate and publish your verdict freely ([agreement template](templates/examiner-agreement.md)).
-- **Remote or in person** (Kazakhstan); in the first half of 2027.
+**Who we're looking for:** an established member of the NixOS, Nix or Kubernetes (CNCF) community, in a recognized role. For example a nixpkgs or NixOS maintainer, a maintainer of a well-known Nix or Kubernetes project, a CNCF ambassador or organizer, or someone with comparable standing. You shouldn't have worked with or for the maintainer, or have a stake in nixlab.
 
-Interested? Write to **egor at mlship dot dev**, or open an issue here.
+**The work:**
+- write or review a sealed set of questions (about 100) and a few broken-lab tasks, and keep them from the candidate;
+- examine live for about three hours, with your own follow-up questions;
+- grade against a published rubric, and sign a public report, a pass or a fail.
+
+About 20–30 hours in total, in the first half of 2027, remote or in person (Kazakhstan).
+
+**The reward:** this is **paid**. The amount is discussed individually by email, agreed before the exam, paid whatever the result (half up front), and stated in the published rules ([agreement template](templates/examiner-agreement.md)).
+
+**To apply,** send an email to **egor at mlship dot dev** with:
+- your **CV**;
+- your role in the community, with links (your GitHub, projects you maintain, talks, the organizations you're part of);
+- any relationship you have with the maintainer or nixlab.
+
+Questions about the exam itself can also go in an issue here.
 
 ## How it works
 
