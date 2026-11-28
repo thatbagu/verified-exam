@@ -1,0 +1,106 @@
+{
+  "protocol": "vexam/1",
+  "candidate": "thatbagu",
+  "examiners": [
+    "EXAMINER_GITHUB_USER"
+  ],
+  "subject": {
+    "repo": "https://github.com/thatbagu/nixlab",
+    "commit": "THE_FROZEN_NIXLAB_COMMIT"
+  },
+  "beacon": {
+    "chain": "quicknet",
+    "round": 0
+  },
+  "commitments": {
+    "bank-b": "EXAMINER_COMMITMENT",
+    "bank-c": "EXAMINER_COMMITMENT"
+  },
+  "rubric": {
+    "max_score": 3,
+    "pass_mark": 0.7,
+    "document": "rubric.md"
+  },
+  "allowed_resources": [
+    "the nixlab repository at the commit above",
+    "man pages and --help output",
+    "the NixOS, Nix and Kubernetes documentation, offline copies"
+  ],
+  "links": [
+    "https://web.archive.org/web/.../preregistration.json",
+    "https://github.com/thatbagu/nixlab/discussions/..."
+  ],
+  "recordings": [
+    "https://archive.org/details/..."
+  ],
+  "categories": [
+    {
+      "id": "settings",
+      "count": 4,
+      "source": {
+        "type": "regex",
+        "paths": [
+          "docs/options/*.md"
+        ],
+        "pattern": "^- \\*\\*`([^`]+)`\\*\\*"
+      },
+      "template": "The setting `{item}`: what it does, how it reaches the running system, and when you'd change it."
+    },
+    {
+      "id": "commands",
+      "count": 2,
+      "source": {
+        "type": "regex",
+        "paths": [
+          "docs/cli.md"
+        ],
+        "pattern": "^\\| `nixlab ([a-z-]+)"
+      },
+      "template": "The command `nixlab {item}`: what it does step by step, and what can go wrong."
+    },
+    {
+      "id": "tests",
+      "count": 2,
+      "source": {
+        "type": "regex",
+        "paths": [
+          "tests/default.nix"
+        ],
+        "pattern": "^  (vm-[a-z0-9-]+) ="
+      },
+      "template": "The VM test `{item}`: what it proves, how, and what a failure would mean."
+    },
+    {
+      "id": "code",
+      "count": 3,
+      "source": {
+        "type": "files",
+        "paths": [
+          "lib/**/*.nix",
+          "modules/**/*.nix",
+          "system/**/*.nix",
+          "tools/**/*.nix"
+        ]
+      },
+      "template": "The file `{item}`: what it's for, how it fits in, and why it's written that way."
+    },
+    {
+      "id": "sealed",
+      "count": 8,
+      "source": {
+        "type": "bank",
+        "bank": "bank-b",
+        "size": 100
+      }
+    },
+    {
+      "id": "practical",
+      "count": 1,
+      "source": {
+        "type": "bank",
+        "bank": "bank-c",
+        "size": 5
+      }
+    }
+  ]
+}

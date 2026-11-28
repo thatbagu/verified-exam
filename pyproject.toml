@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vexam"
+version = "0.1.0"
+description = "Run and verify a publicly verifiable exam"
+requires-python = ">=3.13"
+dependencies = ["py_ecc"]
+license = "MIT"
+
+[project.scripts]
+vexam = "vexam.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
